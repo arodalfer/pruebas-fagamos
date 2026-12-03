@@ -24,7 +24,7 @@ data:
     </head>
     <body>
       <h1>WTCU GitOps</h1>
-      <h2>Versión 1</h2>
+      <h2>Versión 2</h2>
       <p>Aplicación desplegada mediante Rancher Fleet.</p>
     </body>
     </html>
