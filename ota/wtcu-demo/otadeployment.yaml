@@ -1,0 +1,12 @@
+apiVersion: ota.wtcu.gradiant.org/v1alpha1
+kind: OTADeployment
+metadata:
+  name: wtcu-demo-rpi-01
+  namespace: ota-gitops
+spec:
+  targetRef: rpi-wtcu-01
+  distributionSet:
+    name: wtcu-demo
+    version: "10.0"
+  policy:
+    actionType: forced
